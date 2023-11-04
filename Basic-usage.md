@@ -13,11 +13,9 @@ After you've successfully added the `dependency-haven` library to your project, 
    import eup.dependency.haven.callback.DownloadCallback;
    import eup.dependency.haven.model.Coordinates;
    import eup.dependency.haven.model.Dependency;
-   import eup.dependency.haven.model.Pom;
-   import eup.dependency.haven.parser.PomParser;
-   import eup.dependency.haven.repository.LocalStorageFactory;
    import eup.dependency.haven.repository.RemoteRepository;
    import eup.dependency.haven.resolver.DependencyResolver;
+   import java.util.List;
    ```
 
 2. **Coordinates Parsing**:
