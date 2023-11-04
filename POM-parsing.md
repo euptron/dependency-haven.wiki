@@ -24,7 +24,7 @@ The `PomParser` class is used to parse POM (Project Object Model) files and retr
    or with a `Repository`:
 
    ```java
-   Repository repository = new YourRepositoryImplementation();
+   Repository repository = ... // new RepositoryImplementation();
    PomParser parser = new PomParser(repository);
    ```
 
