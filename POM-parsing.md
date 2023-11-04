@@ -2,7 +2,18 @@
 
 The `PomParser` class is used to parse POM (Project Object Model) files and retrieve dependency information. Follow these steps to use the `PomParser` in your project:
 
-1. **Create an Instance of `PomParser`**:
+1. **Imports**:
+
+   Import the necessary classes or methods from the `dependency-haven` library in your code.
+
+   ```java
+   import eup.dependency.haven.model.Coordinates;
+   import eup.dependency.haven.model.Dependency;
+   import eup.dependency.haven.model.Exclusion;
+   import eup.dependency.haven.model.Pom;
+   import eup.dependency.haven.repository.Repository;
+
+2. **Create an Instance of `PomParser`**:
 
    You can create an instance of the `PomParser`. You can optionally pass a `Repository` as a parameter if you have one. Here's how to create an instance:
 
@@ -17,7 +28,7 @@ The `PomParser` class is used to parse POM (Project Object Model) files and retr
    PomParser parser = new PomParser(repository);
    ```
 
-2. **Parse a POM File**:
+3. **Parse a POM File**:
 
    To parse a POM file, provide an `InputStream` containing the POM XML as input. The parser will return a `Pom` object that contains the parsed information. Here's how to parse a POM file:
 
@@ -28,7 +39,7 @@ The `PomParser` class is used to parse POM (Project Object Model) files and retr
 
    Replace `...` with the actual `InputStream` containing your POM XML.
 
-3. **Access Parsed Information**:
+4. **Access Parsed Information**:
 
    You can access various pieces of information from the parsed POM, such as coordinates, dependencies, exclusions, and managed dependencies.
 
@@ -56,7 +67,7 @@ The `PomParser` class is used to parse POM (Project Object Model) files and retr
      List<Dependency> managedDependencies = parsedPom.getManagedDependencies();
      ```
 
-4. **Additional Features**:
+5. **Additional Features**:
 
    The `PomParser` class also supports features such as resolving properties defined in the POM, handling variable references, and more. Please refer to the class implementation for more details.
 
