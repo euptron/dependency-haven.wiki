@@ -4,12 +4,12 @@
 
 Welcome to the official wiki for Dependency Haven, an easy to use and versatile dependency management tool. This wiki is designed to provide you with comprehensive documentation and guidance on how to use this library effectively.
 
-Dependency Haven is a tool that simplifies the process of parsing POM (Project Object Model) files and resolving project dependencies in various programming languages. Whether you're a developer, a system administrator, or a software architect, Dependency Haven can help you manage your project's dependencies effortlessly.
+`Dependency-Haven` is a tool that simplifies the process of parsing POM (Project Object Model) files and resolving project dependencies. Whether you're a developer, a system administrator, or a software architect, Dependency Haven can help you manage your project's dependencies effortlessly.
 
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
-   - [Installation](#installation)
+   - [Installation](https://github.com/etidoUP/dependency-haven/wiki/Installation)
    - [Basic Usage](#basic-usage)
    
 2. [Features](#features)
