@@ -11,6 +11,6 @@ Welcome to the official wiki for Dependency Haven, an easy to use and versatile 
  [Getting Started](#getting-started)
    - [Installation](https://github.com/etidoUP/dependency-haven/wiki/Installation)
    - [Basic Usage](https://github.com/etidoUP/dependency-haven/wiki/Basic-usage)
-   - [POM parsing](#pomparsing)
+   - [POM Parsing](https://github.com/etidoUP/dependency-haven/wiki/POM-parsing)
    - [Caching](#configuration)
    - [Extension](#extension)
